@@ -1,0 +1,7 @@
+Notebooks
+Papers
+
+__pycache__/
+.ipynb_checkpoints/
+*.ipynb
+*.pdf

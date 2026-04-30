@@ -1,0 +1,56 @@
+{
+  "FMNIST": {
+    "data_type"     : "image",
+    "image_shape"   : [28, 28],
+    "train_data"    : "Data/FMNIST/FMNIST_train.npz",
+    "test_data"     : "Data/FMNIST/FMNIST_test.npz",
+    "encoder_path"  : "src/Code/FMnist/FMnist_NeuroGDAVIS_Unsupervised_encoder.keras",
+    "decoder_path"  : "src/Code/FMnist/FMnist_NeuroGDAVIS_Unsupervised_decoder.keras",
+    "embedding_path": "src/Code/FMnist/FMnist_NeuroGDAVIS_Unsupervised.csv"
+  },
+  "Faces": {
+    "data_type"     : "image",
+    "image_shape"   : [120, 128],
+    "train_data"    : "Data/Faces/Faces_train.npz",
+    "test_data"     : "Data/Faces/Faces_test.npz",
+    "decoder_path"  : "src/Code/Faces/Faces_NeuroGDAVIS_Unsupervised_decoder.keras",
+    "embedding_path": "src/Code/Faces/Faces_NeuroGDAVIS_Unsupervised.csv",
+    "samples_train" : "src/Code/Faces/Faces_train.csv",
+    "targets_train" : "src/Code/Faces/Faces_train_groundTruth.csv",
+    "samples_test"  : "src/Code/Faces/Faces_test.csv",
+    "targets_test"  : "src/Code/Faces/Faces_test_groundTruth.csv"
+  },
+  "Faces2": {
+    "data_type"     : "image",
+    "image_shape"   : [60, 64],
+    "train_data"    : "Data/Faces2/Faces2_train.npz",
+    "test_data"     : "Data/Faces2/Faces2_test.npz",
+    "decoder_path"  : "src/Code/Faces2/Faces2_NeuroGDAVIS_Unsupervised_decoder.keras",
+    "embedding_path": "src/Code/Faces2/Faces2_NeuroGDAVIS_Unsupervised.csv",
+    "samples_train" : "src/Code/Faces2/Faces2_train.csv",
+    "targets_train" : "src/Code/Faces2/Faces2_train_groundTruth.csv",
+    "samples_test"  : "src/Code/Faces2/Faces2_test.csv",
+    "targets_test"  : "src/Code/Faces2/Faces2_test_groundTruth.csv"
+  },
+  "Faces4": {
+    "data_type"     : "image",
+    "image_shape"   : [30, 32],
+    "train_data"    : "Data/Faces4/Faces4_train.npz",
+    "test_data"     : "Data/Faces4/Faces4_test.npz",
+    "decoder_path"  : "src/Code/Faces4/Faces4_NeuroGDAVIS_Unsupervised_decoder.keras",
+    "embedding_path": "src/Code/Faces4/Faces4_NeuroGDAVIS_Unsupervised.csv",
+    "samples_train" : "src/Code/Faces4/Faces4_train.csv",
+    "targets_train" : "src/Code/Faces4/Faces4_train_groundTruth.csv",
+    "samples_test"  : "src/Code/Faces4/Faces4_test.csv",
+    "targets_test"  : "src/Code/Faces4/Faces4_test_groundTruth.csv"
+  },
+  "MNIST": {
+    "data_type"     : "image",
+    "image_shape"   : [28, 28],
+    "train_data"    : "Data/MNIST/MNIST_train.npz",
+    "test_data"     : "Data/MNIST/MNIST_test.npz",
+    "encoder_path"  : "src/Code/Mnist/Mnist_NeuroGDAVIS_Unsupervised_encoder.keras",
+    "decoder_path"  : "src/Code/Mnist/Mnist_NeuroGDAVIS_Unsupervised_decoder.keras",
+    "embedding_path": "src/Code/Mnist/Mnist_NeuroGDAVIS_Unsupervised.csv"
+  }
+}
