@@ -1,7 +1,6 @@
 name: HyperImpute
 channels:
   - conda-forge
-  - defaults
 dependencies:
   - _openmp_mutex=4.5=20_gnu
   - bzip2=1.0.8=hda65f42_9
