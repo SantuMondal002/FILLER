@@ -90,9 +90,9 @@ def main():
             decoder, embeddings, batch_size=args.batch_size,
             num_iters=args.num_iters, num_points=args.num_points, seed=args.seed,
         )
-        # X_imputed = keras.ops.vectorized_map(imputer.impute, X_missing)
+        X_imputed = keras.ops.vectorized_map(imputer.impute, X_missing)
 
-        X_imputed = tf.concat([imputer.impute(x) for x in X_missing], axis=0)
+        # X_imputed = tf.concat([imputer.impute(x) for x in X_missing], axis=0)
 
         print("Result:", X_imputed.shape, X_imputed.dtype, "\n")
 
